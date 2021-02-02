@@ -11,7 +11,7 @@
 * Ability to log out
 * Access to NavBar and display of all user owned items.
 
-# 4. Side NavBar (Bookshelves)
+# 4. Side NavBar 
 * User ability to create/edit/delete appliances/electronic.
 * User ability to create/edit/delete parts.
 
