@@ -1,7 +1,7 @@
 # 1. Hosting on Heroku
 * Hosted on a live link that never sleeps
 
-# 2. New account creation, login, guest/demo and about.
+# 2. Sign-Up, Login, Demo, and About.
 * Users can sign up, sign in, log out, read what application is used for.
 * Users can use a demo login to try the site.
 * Users can use an about feature that describes how to use the site.
