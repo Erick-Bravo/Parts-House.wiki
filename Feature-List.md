@@ -23,7 +23,7 @@
 * User can save the URL of the exact place to purchase the part (optional)
 
 
-# 7. Bonus Features
+# 6. Bonus Features
 * Ability to allow access to other users to owned parts-house.
 * Notifications set by user if "part" is a repetitive and timed purchase. (every month/week/year)
 * Takes you to a google search using provided model and serial numbers.
