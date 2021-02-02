@@ -1,1 +1,1 @@
-![merp](https://github.com/Erick-Bravo/Parts-House/blob/main/Color%20Pallete.PNG)
+![merp](https://github.com/Erick-Bravo/Parts-House/blob/main/zResources/Color%20Pallete.PNG)
