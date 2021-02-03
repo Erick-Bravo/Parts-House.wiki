@@ -1,13 +1,13 @@
-## Routes
+# Routes
 
-(Get)
+### (Get)
  - Splash Page (/)
  - User Parts House (/user/:userId/parts-house/:partsHouseId) 
  - Appliances (/user/:userId/parts-house/:partsHouseId/locations/:locationId/appliances)
  - Electronics (/user/:userId/parts-house/:partsHouseId/locations/:locationId/electronics)
  - Other (/user/:userId/parts-house/:partsHouseId/locations/:locationId/other)
   
- (POST/DELETE)
+ ### (POST/DELETE)
  - Create "location" (/user/:userId/parts-house/:partsHouseId/locations/create)
  - Delete "location" (/user/:userId/parts-house/:partsHouseId/locations/:locationId/delete)
  
